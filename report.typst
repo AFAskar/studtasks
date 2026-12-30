@@ -6,18 +6,9 @@
 #show: project.with(
   title: "Studtasks (nadhem) – Shared Academic Task Manager",
   authors: (
-    "Abdulaziz Fahad BinAskar",
-    "Saud Mishari Aldalbahy",
-    "Naif Salman Aldrees",
-    "Abdulaziz Mohammed Alkthiri",
+    "AFAskar",
   ),
-  mentors: (
-    "Dr. Imran Qureshi",
-  ),
-  branch: "College of Computer and Information Sciences (CCIS)",
-  academic-year: "2025-2026",
   features: "fancy-codeblocks",
-  footer-text: "IMSIU",
 )
 
 
